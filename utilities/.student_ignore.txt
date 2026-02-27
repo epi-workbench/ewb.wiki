@@ -1,0 +1,2 @@
+--- Wiki-Maintenance.md ---
+   Line 347: The wiki quality checks are designed to enforce consistent terminology and help catch common errors before committing changes. These checks use the `check_wiki()` function, which scans the wiki for predefined terms (e.g., replacing "instructor" with "author" and "student" with "learner") and optionally runs additional validations.

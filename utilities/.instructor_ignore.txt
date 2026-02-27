@@ -1,0 +1,14 @@
+# Results to ignore
+
+--- Images-and-Media.md ---
+   Line 28: Both buttons return a unique file URL after upload (e.g., `https://dev.epi-workbench.com/instructor/download/media/<uuid>`). Copy this URL for embedding or linking.
+--- Images-and-Media.md ---
+   Line 39: ![Descriptive alt‑text](https://dev.epi-workbench.com/instructor/download/media/<uuid>)
+--- Images-and-Media.md ---
+   Line 57: [Download the data dictionary](https://dev.epi-workbench.com/instructor/download/media/<uuid>)
+--- Working-with-External-Data.md ---
+   Line 16: Doing so creates a unique file URL such as `https://dev.epi-workbench.com/instructor/download/media/<uuid>`. Copy this URL for direct download links (see below).
+--- Working-with-External-Data.md ---
+   Line 31: [Download dataset x](https://dev.epi-workbench.com/instructor/download/media/7b1b7f48-eabc-48c3-8eac-5ce9b8435ef3)
+--- Wiki-Maintenance.md ---
+   Line 347: The wiki quality checks are designed to enforce consistent terminology and help catch common errors before committing changes. These checks use the `check_wiki()` function, which scans the wiki for predefined terms (e.g., replacing "instructor" with "author" and "student" with "learner") and optionally runs additional validations.

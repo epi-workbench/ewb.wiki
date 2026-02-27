@@ -1,0 +1,1 @@
+<img align="left" src="img/epi_workbench_epi_favicon.png" alt="Epi-Workbench hex logo" width="50" height="58" style="margin: 0 1em 0 1em"> [Epi-Workbench](https://www.epi-workbench.com) &bull; [Contributor Guide](https://www.contributor-covenant.org/version/2/0/code_of_conduct/) &bull; [Wiki Home](https://github.com/epi-workbench/ewb/wiki)

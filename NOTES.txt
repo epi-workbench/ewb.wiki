@@ -1,0 +1,47 @@
+# =============================================================================
+# ewb wiki
+# 2026-02-26
+#
+# These are not tasks. Tasks go in GitHub. These are notes on using R, RStudio,
+# Quartro, ect. for building the wiki.
+# =============================================================================
+
+Useful links and documentation:
+-------------------------------
+Link to ewb GitHub: https://github.com/epi-workbench/ewb
+Link to ewb wiki: https://github.com/epi-workbench/ewb/wiki
+Link to Quarto documentation: https://quarto.org/
+
+
+Using Quarto documents to build these Wiki pages:
+--------------------------------------------
+* Link to GitHub issue with explanation of using Quarto for Wiki pages: https://github.com/brad-cannell/r4epi/issues/82
+* Link to GitHub Flavored Markdown (GFM) documentation: https://quarto.org/docs/output-formats/gfm.html
+* Steps:
+  * Create the page as a Quarto document with "format: gfm" in the YAML header.
+  * Click Render to create the md file that GitHub uses.
+  * Make all edits in Quarto. Click render and push to GH when done.
+
+
+Using font awesome:
+-------------------
+
+Link to font awesome: https://fontawesome.com/
+
+<img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/crown.svg" width="50" height="50">
+
+<p class="under-construction"> `r fontawesome::fa("hammer", fill = "#000000", height="1em")` This chapter is still under heavy development and may still undergo significant changes.</p>
+
+
+Using Git in the terminal:
+--------------------------
+- Open the terminal tab
+- Stage files using "git add filename" or "git add ."
+- Commit files using "git commit"
+  - You can add -m "commit message" to commit with a message only.
+  - Otherwise, git will open VIM.
+  - Immediately type "i" to enter instert mode.
+  - First line is the short description. Leave a blank line after it. Everything else is the extended description.
+  - Hit esc once done to exit insert mode.
+  - Type :wq to save your commit and exit Vim
+  - Push using git push
